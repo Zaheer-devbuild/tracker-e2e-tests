@@ -1,0 +1,22 @@
+{
+  "name": "tracker-e2e-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:live": "E2E_TARGET=live playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc"
+  },
+  "overrides": {
+    "playwright-core": "1.63.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "typescript": "~5.9"
+  }
+}
